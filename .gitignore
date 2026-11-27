@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+# ¡Nunca subir credenciales ni el keystore!
+keystore.properties
+keystore/*.jks
+keystore/*.base64
+*.keystore
